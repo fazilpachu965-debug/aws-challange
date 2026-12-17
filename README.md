@@ -20,6 +20,18 @@ Target group :80, health check GET /health
 Private subnets -- default route --> one NAT Gateway --> Internet
 ```
 
+## Presentation previews
+
+These slides show the deployment overview, request path, subnet layout, and health/scaling behavior.
+
+![Deployment overview](assets/aws-overview.png)
+
+![Request flow](assets/aws-request-flow.png)
+
+![VPC and subnet layout](assets/aws-network-layout.png)
+
+![Health checks and scaling](assets/aws-health-and-scaling.png)
+
 The template creates:
 
 - One VPC (`10.0.0.0/16`), two public subnets, and two private subnets. Subnets use the first two Availability Zones available in the selected region.
